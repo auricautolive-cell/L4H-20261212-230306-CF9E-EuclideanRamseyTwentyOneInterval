@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The Lipschitz factor one hundred times the endpoint distance adds exactly eleven sevenths to the midpoint gap.",
+      "clause": "source-claim",
+      "conclusion": "The exact midpoint gap is forty-five sevenths and the interval bound is eight.",
+      "definitions": "Both statements refer to modulus thirty-three and length twenty-one, with the maximum over all real linear coefficients.",
+      "dependencies": "The rational collision enumeration and the length-twenty-one Lipschitz factor from Lemma 2.3 justify the estimates.",
+      "hypotheses": "The first conjunct is a fixed computation. The second assumes the coefficient lies between the two stated rational endpoints.",
+      "nonvacuity": "Three tenths equals two hundred ten seven-hundredths, the midpoint of two distinct included endpoints.",
+      "quantifiers": "The midpoint evaluation is fixed and the upper bound ranges over all real coefficients in the closed interval.",
+      "scope_and_credit": "Leung and Yip give the displayed interval in equation 23 and use it as the broad initial screen for rational ratios.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2a9cbac40e7de9f04c35f3c6111a2a7c96802951778c5290e241ba217aa3e145",
+  "repository": "lean4human/L4H-20261212-230306-CF9E-EuclideanRamseyTwentyOneInterval",
+  "reviewer_operation": "site-review-UVbXcHrauL1MWjm2SAUwEQvh3t9L3c0wVEf8fQ25i-8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 8 equation 23 and the preceding evaluation give the two conjuncts. Exact collision evaluation independently returned forty-five sevenths. The distance from the midpoint to either closed endpoint is eleven seven-hundredths.",
+  "source_digest": "4a2e6a8bcf5405e6a76ce957ec55e1d74d3ac4b8ad5c6ce97743123e30606453",
+  "target_id": "proposition"
+}

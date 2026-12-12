@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For $(p,s)=(33,8)$, Lemma 2.4 gives $G_{33,21}\\left(\\frac{3}{10}\\right)=\\frac{45}{7}.$ Since the Lipschitz constant in Lemma 2.3 is $100$, the interval $I=\\left[\\frac{199}{700},\\frac{221}{700}\\right]$ satisfies $G_{33,21}(U)\\leq 8$ for every $U\\in I$. For the same coloring, ( 7 ) gives $R\\in[8,17/2]\\pmod{33/2}$. This interval and $I$ have lengths $1/2$ and $11/350$, respectively. Thus the sufficient condition ( 14 ) holds whenever $\\frac{a}{2}+\\frac{11b}{350}\\geq\\frac{33}{2},\\qquad\\text{equivalently}\\qquad 175a+11b\\geq 5775.$",
+      "id": "source-claim",
+      "lean_fragment": "def ramseyTwentyOneInterval : Prop :=\n  ramseyMaxGap 33 21 (3/10) = 45/7 ∧\n  (∀ u ∈ Set.Icc ((199 : ℝ)/700) (221/700), ramseyMaxGap 33 21 u ≤ 8)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-e01f943e06e1457e2331e0ff483f304b37446a29",
+  "reading": {
+    "en": {
+      "contribution": "The proposition freezes the stated conclusion and its applicable range.",
+      "credit": "The cited paper proves this statement using the methods at the given locator.",
+      "motivation": "An interval for the twenty-one-term proof.",
+      "statement": "For period thirty-three, the gap at three tenths is $45/7$, and the gap is at most eight throughout $[199/700,221/700]$.",
+      "title": "An interval for the twenty-one-term proof"
+    },
+    "zh": {
+      "contribution": "固定原文结论及其适用范围。",
+      "credit": "原论文在所列位置给出陈述与证明。",
+      "motivation": "二十一项证明所用的区间。",
+      "statement": "周期为三十三时，二次项系数为十分之三的间隙是 $45/7$。区间 $[199/700,221/700]$ 内的间隙至多为八。",
+      "title": "二十一项证明所用的区间"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-230306-CF9E-EuclideanRamseyTwentyOneInterval",
+  "review_scope": {
+    "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+    "correspondence": {
+      "conclusion": "For period thirty-three, the gap at three tenths is $45/7$, and the gap is at most eight throughout $[199/700,221/700]$.",
+      "correspondence": "The frozen target is the closed declaration ramseyTwentyOneInterval.",
+      "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+      "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+      "reviewer": "site-review-UVbXcHrauL1MWjm2SAUwEQvh3t9L3c0wVEf8fQ25i-8",
+      "scope": "Section 3.3, equation 23, page 8",
+      "source_statement": "For $(p,s)=(33,8)$, Lemma 2.4 gives $G_{33,21}\\left(\\frac{3}{10}\\right)=\\frac{45}{7}.$ Since the Lipschitz constant in Lemma 2.3 is $100$, the interval $I=\\left[\\frac{199}{700},\\frac{221}{700}\\right]$ satisfies $G_{33,21}(U)\\leq 8$ for every $U\\in I$. For the same coloring, ( 7 ) gives $R\\in[8,17/2]\\pmod{33/2}$. This interval and $I$ have lengths $1/2$ and $11/350$, respectively. Thus the sufficient condition ( 14 ) holds whenever $\\frac{a}{2}+\\frac{11b}{350}\\geq\\frac{33}{2},\\qquad\\text{equivalently}\\qquad 175a+11b\\geq 5775.$"
+    },
+    "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+    "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+    "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+    "preparer": "site-publication-e01f943e06e1457e2331e0ff483f304b37446a29",
+    "reviewer": "site-review-UVbXcHrauL1MWjm2SAUwEQvh3t9L3c0wVEf8fQ25i-8",
+    "source_sha256": "4a2e6a8bcf5405e6a76ce957ec55e1d74d3ac4b8ad5c6ce97743123e30606453",
+    "target_digest": "7909657f9d8660df05e45b32a8af2b1cb57724ea421a58acd2c575e97090adbb"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hei Chun Leung",
+      "Chi Hoi Yip"
+    ],
+    "locator": "Section 3.3, equation 23, page 8",
+    "path": "README.md",
+    "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+    "revision": "e01f943e06e1457e2331e0ff483f304b37446a29",
+    "sha256": "4a2e6a8bcf5405e6a76ce957ec55e1d74d3ac4b8ad5c6ce97743123e30606453"
+  },
+  "source_digest": "4a2e6a8bcf5405e6a76ce957ec55e1d74d3ac4b8ad5c6ce97743123e30606453",
+  "sources": {
+    "README.md": {
+      "sha256": "4a2e6a8bcf5405e6a76ce957ec55e1d74d3ac4b8ad5c6ce97743123e30606453"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nnoncomputable def ramseyResidue (p x : ℝ) : ℝ := x - (⌊x/p⌋ : ℝ) * p\n\nnoncomputable def ramseyCircleGap (p : ℝ) (m : ℕ) (u β : ℝ) : ℝ := by\n  classical\n  let xs := ((Finset.range m).image fun k =>\n    ramseyResidue p (-u*(k : ℝ)^2-β*k)).sort (· ≤ ·)\n  let adjacent := (xs.zip xs.tail).map (fun pair => pair.2-pair.1)\n  exact (adjacent ++ [p + xs.headD 0 - xs.getLastD 0]).foldl max 0\n\nnoncomputable def ramseyMaxGap (p : ℝ) (m : ℕ) (u : ℝ) : ℝ :=\n  sSup (Set.range fun β : ℝ => ramseyCircleGap p m u β)\n\ndef ramseyTwentyOneInterval : Prop :=\n  ramseyMaxGap 33 21 (3/10) = 45/7 ∧\n  (∀ u ∈ Set.Icc ((199 : ℝ)/700) (221/700), ramseyMaxGap 33 21 u ≤ 8)\n\ndef wishpool_target_prop : Prop :=\n  ramseyTwentyOneInterval\n",
+    "state": "preparing",
+    "target_digest": "7909657f9d8660df05e45b32a8af2b1cb57724ea421a58acd2c575e97090adbb"
+  },
+  "target_id": "proposition"
+}
