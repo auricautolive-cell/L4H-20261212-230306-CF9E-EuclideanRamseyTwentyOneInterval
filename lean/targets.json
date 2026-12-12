@@ -24,6 +24,30 @@
           "value": "二十一项证明所用的区间。"
         }
       },
+      "review": {
+        "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+        "correspondence": {
+          "conclusion": "For period thirty-three, the gap at three tenths is $45/7$, and the gap is at most eight throughout $[199/700,221/700]$.",
+          "correspondence": "The frozen target is the closed declaration ramseyTwentyOneInterval.",
+          "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+          "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+          "reviewer": "site-review-UVbXcHrauL1MWjm2SAUwEQvh3t9L3c0wVEf8fQ25i-8",
+          "scope": "Section 3.3, equation 23, page 8",
+          "source_statement": "For $(p,s)=(33,8)$, Lemma 2.4 gives $G_{33,21}\\left(\\frac{3}{10}\\right)=\\frac{45}{7}.$ Since the Lipschitz constant in Lemma 2.3 is $100$, the interval $I=\\left[\\frac{199}{700},\\frac{221}{700}\\right]$ satisfies $G_{33,21}(U)\\leq 8$ for every $U\\in I$. For the same coloring, ( 7 ) gives $R\\in[8,17/2]\\pmod{33/2}$. This interval and $I$ have lengths $1/2$ and $11/350$, respectively. Thus the sufficient condition ( 14 ) holds whenever $\\frac{a}{2}+\\frac{11b}{350}\\geq\\frac{33}{2},\\qquad\\text{equivalently}\\qquad 175a+11b\\geq 5775.$"
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+        "evidence": {
+          "audit_sha256": "a57b7ca9d2fed85e1971845fb0e6f8eaace42a67159dd357b6d13c40c894f3dd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2a9cbac40e7de9f04c35f3c6111a2a7c96802951778c5290e241ba217aa3e145"
+        },
+        "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+        "preparer": "site-publication-e01f943e06e1457e2331e0ff483f304b37446a29",
+        "reviewer": "site-review-UVbXcHrauL1MWjm2SAUwEQvh3t9L3c0wVEf8fQ25i-8",
+        "source_sha256": "4a2e6a8bcf5405e6a76ce957ec55e1d74d3ac4b8ad5c6ce97743123e30606453",
+        "target_digest": "7909657f9d8660df05e45b32a8af2b1cb57724ea421a58acd2c575e97090adbb"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "e01f943e06e1457e2331e0ff483f304b37446a29",
         "sha256": "4a2e6a8bcf5405e6a76ce957ec55e1d74d3ac4b8ad5c6ce97743123e30606453"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "7909657f9d8660df05e45b32a8af2b1cb57724ea421a58acd2c575e97090adbb"
     }
   }
